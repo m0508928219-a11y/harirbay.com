@@ -1,141 +1,38 @@
+
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#102b27">
+
   <title>HarirBay | The World of Fine Textiles & Timeless Style</title>
+
   <meta name="description" content="Explore the world of fine textiles, silk, thoughtful craftsmanship and timeless fashion with HarirBay. Discover stories, materials and inspiration from the world of textiles.">
+
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://harirbay.com/">
+
+  <!-- FAVICON: HarirBay Gold H -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23102b27'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23c7a46a' stroke-width='1.5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='37' fill='%23e6d5b3'%3EH%3C/text%3E%3C/svg%3E">
+  <meta name="apple-mobile-web-app-title" content="HarirBay">
+
+  <!-- SOCIAL MEDIA -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="HarirBay | The World of Fine Textiles">
   <meta property="og:description" content="A considered perspective on silk, fine fabrics, craftsmanship and timeless style.">
   <meta property="og:url" content="https://harirbay.com/">
   <meta property="og:site_name" content="HarirBay">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85">
+
   <meta name="twitter:card" content="summary_large_image">
+
+  <!-- FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{
-      --forest:#102b27; --forest-2:#183b34; --cream:#f6f2e9; --paper:#fffdf8;
-      --gold:#c7a46a; --gold-light:#e6d5b3; --ink:#202b28; --muted:#6f7973;
-      --line:#e7e0d4; --white:#fff; --shadow:0 24px 70px rgba(16,43,39,.12);
-      --serif:"Playfair Display",Georgia,serif; --sans:"DM Sans",Arial,sans-serif;
-      --arabic:"Tajawal",Tahoma,sans-serif;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:90px}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}
-    body[dir="rtl"]{font-family:var(--arabic)}
-    a{color:inherit;text-decoration:none}
-    button{font:inherit}
-    .topline{height:4px;background:linear-gradient(90deg,var(--forest),var(--gold),var(--forest))}
-    .site-header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(231,224,212,.8)}
-    .nav-wrap{max-width:1200px;margin:auto;padding:0 28px;height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:12px;min-width:max-content}
-    .brand-mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:var(--serif);font-size:24px;position:relative}
-    .brand-mark:after{content:"";position:absolute;inset:5px;border:1px solid rgba(199,164,106,.45);border-radius:50%}
-    .brand-name{font-family:var(--serif);font-size:25px;letter-spacing:.3px;color:var(--forest);font-weight:700}
-    .brand-name span{color:var(--gold)}
-    .nav-links{display:flex;align-items:center;gap:30px;color:#48534e;font-size:13px;font-weight:600}
-    .nav-links a:hover{color:var(--gold)}
-    .nav-actions{display:flex;align-items:center;gap:10px}
-    .lang-btn,.menu-btn{border:1px solid var(--line);background:transparent;color:var(--forest);border-radius:30px;padding:9px 14px;cursor:pointer;font-weight:700;font-size:12px}
-    .menu-btn{display:none}
-    .hero{background:var(--forest);color:var(--white);position:relative;overflow:hidden;min-height:650px;display:flex;align-items:center}
-    .hero:before{content:"";position:absolute;width:580px;height:580px;border:1px solid rgba(199,164,106,.23);border-radius:50%;right:-150px;top:-210px}
-    .hero:after{content:"";position:absolute;width:410px;height:410px;border:1px solid rgba(199,164,106,.17);border-radius:50%;right:-65px;top:-125px}
-    .hero-inner{max-width:1200px;width:100%;margin:auto;padding:90px 28px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:58px;position:relative;z-index:1}
-    .eyebrow{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold-light);font-size:10px;font-weight:700}
-    .eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
-    h1{font-family:var(--serif);font-size:clamp(52px,7vw,88px);line-height:1.04;letter-spacing:-2px;font-weight:500;margin:24px 0}
-    h1 em{font-style:normal;color:var(--gold-light)}
-    .hero-copy{max-width:540px;color:#d4ded8;font-size:16px;line-height:1.9;margin:0 0 32px}
-    .hero-buttons{display:flex;flex-wrap:wrap;gap:12px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.5px;transition:.25s;border:1px solid transparent}
-    .btn-gold{background:var(--gold);color:#142b26}
-    .btn-gold:hover{background:#d8ba88;transform:translateY(-2px)}
-    .btn-outline{border-color:rgba(255,255,255,.35);color:white}
-    .btn-outline:hover{border-color:var(--gold);color:var(--gold-light)}
-    .hero-art{min-height:430px;position:relative;display:grid;place-items:center}
-    .hero-photo{width:min(100%,470px);height:450px;object-fit:cover;display:block;filter:saturate(.72);border-radius:2px}
-    .photo-frame{position:absolute;inset:20px -16px -16px 20px;border:1px solid rgba(199,164,106,.65);pointer-events:none}
-    .hero-stamp{position:absolute;bottom:15px;left:-24px;background:var(--cream);color:var(--forest);width:118px;height:118px;border-radius:50%;display:grid;place-items:center;text-align:center;padding:15px;font-family:var(--serif);font-size:14px;line-height:1.3;border:5px solid var(--forest);outline:1px solid var(--gold)}
-    .section{padding:100px 28px}
-    .section-inner{max-width:1200px;margin:auto}
-    .section-kicker{text-transform:uppercase;color:#9b7a4b;letter-spacing:2.5px;font-size:10px;font-weight:700;margin-bottom:13px}
-    .section-title{font-family:var(--serif);font-size:clamp(34px,4.5vw,54px);line-height:1.15;color:var(--forest);font-weight:500;margin:0 0 18px}
-    .section-intro{max-width:650px;color:var(--muted);font-size:15px;line-height:1.9}
-    .intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:start}
-    .intro-note{border-left:2px solid var(--gold);padding:8px 0 8px 24px;color:#59645e;font-family:var(--serif);font-size:22px;line-height:1.55}
-    .collection{background:var(--cream)}
-    .collection-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}
-    .collection-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-    .collection-card{background:var(--paper);min-width:0}
-    .collection-card img{width:100%;height:260px;object-fit:cover;display:block;filter:saturate(.78);transition:transform .5s}
-    .collection-card{overflow:hidden}
-    .collection-card:hover img{transform:scale(1.04)}
-    .card-body{padding:22px 20px 25px}
-    .card-number{font-size:10px;color:var(--gold);letter-spacing:2px;font-weight:700}
-    .card-body h3{font-family:var(--serif);font-size:22px;font-weight:500;color:var(--forest);margin:7px 0}
-    .card-body p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
-    .manifesto{background:var(--forest);color:white;text-align:center;position:relative;overflow:hidden}
-    .manifesto:before,.manifesto:after{content:"";position:absolute;border:1px solid rgba(199,164,106,.2);border-radius:50%;width:360px;height:360px;top:50%;transform:translateY(-50%)}
-    .manifesto:before{left:-180px}.manifesto:after{right:-180px}
-    .manifesto .section-title{color:white;max-width:800px;margin:0 auto 22px}
-    .manifesto p{max-width:690px;margin:auto;color:#d4ded8;font-size:15px;line-height:2}
-    .manifesto .section-kicker{color:var(--gold-light)}
-    .journal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
-    .journal-card{border:1px solid var(--line);background:white}
-    .journal-card img{width:100%;height:210px;object-fit:cover;display:block}
-    .journal-content{padding:23px}
-    .journal-content small{color:#9b7a4b;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
-    .journal-content h3{font-family:var(--serif);font-size:22px;color:var(--forest);font-weight:500;line-height:1.3;margin:10px 0}
-    .journal-content p{font-size:13px;color:var(--muted);line-height:1.8;margin:0}
-    .contact{background:#f3eee4}
-    .contact-box{background:var(--paper);padding:55px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;border:1px solid var(--line)}
-    .contact-box .section-title{font-size:38px;margin-bottom:10px}
-    .contact-box p{color:var(--muted);font-size:14px;margin:0}
-    .contact-actions{display:flex;flex-wrap:wrap;gap:10px}
-    .contact-actions .btn-dark{background:var(--forest);color:white}
-    .contact-actions .btn-dark:hover{background:var(--forest-2)}
-    footer{background:#0b211e;color:#b9c5be;padding:32px 28px}
-    .footer-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-    .footer-brand{font-family:var(--serif);font-size:22px;color:white}
-    .footer-brand span{color:var(--gold)}
-    .footer-small{font-size:11px;color:#93a39a}
-    .footer-links{display:flex;gap:20px;font-size:12px}
-    .footer-links a:hover{color:var(--gold-light)}
-    [hidden]{display:none!important}
-    body[dir="rtl"] .eyebrow:before{display:none}
-    body[dir="rtl"] .eyebrow:after{content:"";width:34px;height:1px;background:var(--gold)}
-    body[dir="rtl"] .intro-note{border-left:0;border-right:2px solid var(--gold);padding:8px 24px 8px 0}
-    body[dir="rtl"] .features,.rtl-text{text-align:right}
-    body[dir="rtl"] .brand-name{font-family:var(--arabic);font-weight:800}
-    body[dir="rtl"] .section-title,body[dir="rtl"] h1{font-family:var(--arabic);letter-spacing:0}
-    body[dir="rtl"] .card-body h3,body[dir="rtl"] .journal-content h3{font-family:var(--arabic)}
-    @media(max-width:900px){
-      .nav-links{gap:16px}.hero-inner{gap:30px}.hero-art{min-height:360px}.hero-photo{height:370px}
-      .collection-grid{grid-template-columns:repeat(2,1fr)}.collection-card img{height:240px}
-      .intro-grid{gap:40px}.contact-box{padding:38px}
-    }
-    @media(max-width:680px){
-      .nav-wrap{height:70px;padding:0 18px}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:18px 24px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:15px}
-      .nav-links.open{display:flex}.menu-btn{display:inline-flex}.brand-name{font-size:22px}
-      .hero{min-height:0}.hero-inner{grid-template-columns:1fr;padding:72px 22px 65px;gap:35px}
-      h1{font-size:58px}.hero-copy{font-size:14px}.hero-art{min-height:300px;margin:0 10px 8px}
-      .hero-photo{height:310px;width:100%}.hero-stamp{width:94px;height:94px;font-size:12px;left:-12px;bottom:8px}
-      .section{padding:70px 22px}.intro-grid{grid-template-columns:1fr;gap:25px}.intro-note{font-size:19px}
-      .collection-head{display:block}.collection-head .section-intro{margin-top:12px}
-      .collection-grid{gap:12px}.collection-card img{height:180px}.card-body{padding:16px 13px 18px}.card-body h3{font-size:18px}
-      .journal-grid{grid-template-columns:1fr;gap:16px}.journal-card img{height:220px}
-      .contact-box{grid-template-columns:1fr;padding:30px 22px}.contact-box .section-title{font-size:31px}
-      .footer-inner{justify-content:center;text-align:center;flex-direction:column}.footer-links{flex-wrap:wrap;justify-content:center}
-    }
-    @media(max-width:390px){.collection-grid{grid-template-columns:1fr}.collection-card img{height:220px}.lang-btn{padding:8px 10px}}
-  </style>
+
+  <!-- STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -146,189 +43,1149 @@
     "inLanguage":["en","ar"]
   }
   </script>
+
+  <style>
+    :root {
+      --forest:#102b27;
+      --forest-2:#183b34;
+      --cream:#f6f2e9;
+      --paper:#fffdf8;
+      --gold:#c7a46a;
+      --gold-light:#e6d5b3;
+      --ink:#202b28;
+      --muted:#6f7973;
+      --line:#e7e0d4;
+      --white:#fff;
+      --shadow:0 24px 70px rgba(16,43,39,.12);
+      --serif:"Playfair Display",Georgia,serif;
+      --sans:"DM Sans",Arial,sans-serif;
+      --arabic:"Tajawal",Tahoma,sans-serif;
+    }
+
+    * {
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
+
+    html {
+      scroll-behavior:smooth;
+      scroll-padding-top:90px;
+    }
+
+    body {
+      background:var(--paper);
+      color:var(--ink);
+      font-family:var(--sans);
+      line-height:1.65;
+    }
+
+    body[dir="rtl"] {
+      font-family:var(--arabic);
+    }
+
+    a {
+      color:inherit;
+      text-decoration:none;
+    }
+
+    button {
+      font:inherit;
+    }
+
+    .topline {
+      height:4px;
+      background:linear-gradient(90deg,var(--forest),var(--gold),var(--forest));
+    }
+
+    /* HEADER */
+
+    .site-header {
+      position:sticky;
+      top:0;
+      z-index:50;
+      background:rgba(255,253,248,.94);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(231,224,212,.8);
+    }
+
+    .nav-wrap {
+      max-width:1200px;
+      margin:auto;
+      padding:0 28px;
+      height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand {
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:max-content;
+    }
+
+    .brand-mark {
+      width:43px;
+      height:43px;
+      border:1px solid var(--gold);
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      color:var(--gold);
+      font-family:var(--serif);
+      font-size:24px;
+      position:relative;
+    }
+
+    .brand-mark:after {
+      content:"";
+      position:absolute;
+      inset:5px;
+      border:1px solid rgba(199,164,106,.45);
+      border-radius:50%;
+    }
+
+    .brand-name {
+      font-family:var(--serif);
+      font-size:25px;
+      letter-spacing:.3px;
+      color:var(--forest);
+      font-weight:700;
+    }
+
+    .brand-name span,
+    .footer-brand span {
+      color:var(--gold);
+    }
+
+    .nav-links {
+      display:flex;
+      align-items:center;
+      gap:30px;
+      color:#48534e;
+      font-size:13px;
+      font-weight:600;
+    }
+
+    .nav-links a:hover {
+      color:var(--gold);
+    }
+
+    .nav-actions {
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+
+    .lang-btn,
+    .menu-btn {
+      border:1px solid var(--line);
+      background:transparent;
+      color:var(--forest);
+      border-radius:30px;
+      padding:9px 14px;
+      cursor:pointer;
+      font-weight:700;
+      font-size:12px;
+    }
+
+    .menu-btn {
+      display:none;
+    }
+
+    /* HERO */
+
+    .hero {
+      background:var(--forest);
+      color:var(--white);
+      position:relative;
+      overflow:hidden;
+      min-height:650px;
+      display:flex;
+      align-items:center;
+    }
+
+    .hero:before {
+      content:"";
+      position:absolute;
+      width:580px;
+      height:580px;
+      border:1px solid rgba(199,164,106,.23);
+      border-radius:50%;
+      right:-150px;
+      top:-210px;
+    }
+
+    .hero:after {
+      content:"";
+      position:absolute;
+      width:410px;
+      height:410px;
+      border:1px solid rgba(199,164,106,.17);
+      border-radius:50%;
+      right:-65px;
+      top:-125px;
+    }
+
+    .hero-inner {
+      max-width:1200px;
+      width:100%;
+      margin:auto;
+      padding:90px 28px;
+      display:grid;
+      grid-template-columns:1.03fr .97fr;
+      align-items:center;
+      gap:58px;
+      position:relative;
+      z-index:1;
+    }
+
+    .eyebrow {
+      display:flex;
+      align-items:center;
+      gap:12px;
+      text-transform:uppercase;
+      letter-spacing:3px;
+      color:var(--gold-light);
+      font-size:10px;
+      font-weight:700;
+    }
+
+    .eyebrow:before {
+      content:"";
+      width:34px;
+      height:1px;
+      background:var(--gold);
+    }
+
+    h1 {
+      font-family:var(--serif);
+      font-size:clamp(52px,7vw,88px);
+      line-height:1.04;
+      letter-spacing:-2px;
+      font-weight:500;
+      margin:24px 0;
+    }
+
+    h1 em {
+      font-style:normal;
+      color:var(--gold-light);
+    }
+
+    .hero-copy {
+      max-width:540px;
+      color:#d4ded8;
+      font-size:16px;
+      line-height:1.9;
+      margin:0 0 32px;
+    }
+
+    .hero-buttons {
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .btn {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:14px 22px;
+      border-radius:3px;
+      font-size:12px;
+      font-weight:700;
+      letter-spacing:.5px;
+      transition:.25s;
+      border:1px solid transparent;
+      cursor:pointer;
+    }
+
+    .btn-gold {
+      background:var(--gold);
+      color:#142b26;
+    }
+
+    .btn-gold:hover {
+      background:#d8ba88;
+      transform:translateY(-2px);
+    }
+
+    .btn-outline {
+      border-color:rgba(255,255,255,.35);
+      color:white;
+    }
+
+    .btn-outline:hover {
+      border-color:var(--gold);
+      color:var(--gold-light);
+    }
+
+    .hero-art {
+      min-height:430px;
+      position:relative;
+      display:grid;
+      place-items:center;
+    }
+
+    .hero-photo {
+      width:min(100%,470px);
+      height:450px;
+      object-fit:cover;
+      display:block;
+      filter:saturate(.72);
+      border-radius:2px;
+    }
+
+    .photo-frame {
+      position:absolute;
+      inset:20px -16px -16px 20px;
+      border:1px solid rgba(199,164,106,.65);
+      pointer-events:none;
+    }
+
+    .hero-stamp {
+      position:absolute;
+      bottom:15px;
+      left:-24px;
+      background:var(--cream);
+      color:var(--forest);
+      width:118px;
+      height:118px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      text-align:center;
+      padding:15px;
+      font-family:var(--serif);
+      font-size:14px;
+      line-height:1.3;
+      border:5px solid var(--forest);
+      outline:1px solid var(--gold);
+    }
+
+    /* SECTIONS */
+
+    .section {
+      padding:100px 28px;
+    }
+
+    .section-inner {
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .section-kicker {
+      text-transform:uppercase;
+      color:#9b7a4b;
+      letter-spacing:2.5px;
+      font-size:10px;
+      font-weight:700;
+      margin-bottom:13px;
+    }
+
+    .section-title {
+      font-family:var(--serif);
+      font-size:clamp(34px,4.5vw,54px);
+      line-height:1.15;
+      color:var(--forest);
+      font-weight:500;
+      margin:0 0 18px;
+    }
+
+    .section-intro {
+      max-width:650px;
+      color:var(--muted);
+      font-size:15px;
+      line-height:1.9;
+    }
+
+    .intro-grid {
+      display:grid;
+      grid-template-columns:.8fr 1.2fr;
+      gap:90px;
+      align-items:start;
+    }
+
+    .intro-note {
+      border-left:2px solid var(--gold);
+      padding:8px 0 8px 24px;
+      color:#59645e;
+      font-family:var(--serif);
+      font-size:22px;
+      line-height:1.55;
+    }
+
+    /* COLLECTION */
+
+    .collection {
+      background:var(--cream);
+    }
+
+    .collection-head {
+      display:flex;
+      justify-content:space-between;
+      align-items:end;
+      gap:30px;
+      margin-bottom:42px;
+    }
+
+    .collection-grid {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+
+    .collection-card {
+      background:var(--paper);
+      min-width:0;
+      overflow:hidden;
+    }
+
+    .collection-card img {
+      width:100%;
+      height:260px;
+      object-fit:cover;
+      display:block;
+      filter:saturate(.78);
+      transition:transform .5s;
+    }
+
+    .collection-card:hover img {
+      transform:scale(1.04);
+    }
+
+    .card-body {
+      padding:22px 20px 25px;
+    }
+
+    .card-number {
+      font-size:10px;
+      color:var(--gold);
+      letter-spacing:2px;
+      font-weight:700;
+    }
+
+    .card-body h3 {
+      font-family:var(--serif);
+      font-size:22px;
+      font-weight:500;
+      color:var(--forest);
+      margin:7px 0;
+    }
+
+    .card-body p {
+      font-size:12px;
+      line-height:1.8;
+      color:var(--muted);
+      margin:0;
+    }
+
+    /* MANIFESTO */
+
+    .manifesto {
+      background:var(--forest);
+      color:white;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .manifesto:before,
+    .manifesto:after {
+      content:"";
+      position:absolute;
+      border:1px solid rgba(199,164,106,.2);
+      border-radius:50%;
+      width:360px;
+      height:360px;
+      top:50%;
+      transform:translateY(-50%);
+    }
+
+    .manifesto:before { left:-180px; }
+    .manifesto:after { right:-180px; }
+
+    .manifesto .section-title {
+      color:white;
+      max-width:800px;
+      margin:0 auto 22px;
+    }
+
+    .manifesto p {
+      max-width:690px;
+      margin:auto;
+      color:#d4ded8;
+      font-size:15px;
+      line-height:2;
+    }
+
+    .manifesto .section-kicker {
+      color:var(--gold-light);
+    }
+
+    /* JOURNAL */
+
+    .journal-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+      margin-top:40px;
+    }
+
+    .journal-card {
+      border:1px solid var(--line);
+      background:white;
+    }
+
+    .journal-card img {
+      width:100%;
+      height:210px;
+      object-fit:cover;
+      display:block;
+    }
+
+    .journal-content {
+      padding:23px;
+    }
+
+    .journal-content small {
+      color:#9b7a4b;
+      font-size:10px;
+      letter-spacing:1.5px;
+      text-transform:uppercase;
+      font-weight:700;
+    }
+
+    .journal-content h3 {
+      font-family:var(--serif);
+      font-size:22px;
+      color:var(--forest);
+      font-weight:500;
+      line-height:1.3;
+      margin:10px 0;
+    }
+
+    .journal-content p {
+      font-size:13px;
+      color:var(--muted);
+      line-height:1.8;
+      margin:0;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      background:#f3eee4;
+    }
+
+    .contact-box {
+      background:var(--paper);
+      padding:55px;
+      display:grid;
+      grid-template-columns:1fr auto;
+      align-items:center;
+      gap:30px;
+      border:1px solid var(--line);
+    }
+
+    .contact-box .section-title {
+      font-size:38px;
+      margin-bottom:10px;
+    }
+
+    .contact-box p {
+      color:var(--muted);
+      font-size:14px;
+      margin:0;
+    }
+
+    .contact-actions {
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+
+    .contact-actions .btn-dark {
+      background:var(--forest);
+      color:white;
+    }
+
+    .contact-actions .btn-dark:hover {
+      background:var(--forest-2);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background:#0b211e;
+      color:#b9c5be;
+      padding:32px 28px;
+    }
+
+    .footer-inner {
+      max-width:1200px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand {
+      font-family:var(--serif);
+      font-size:22px;
+      color:white;
+    }
+
+    .footer-small {
+      font-size:11px;
+      color:#93a39a;
+    }
+
+    .footer-links {
+      display:flex;
+      gap:20px;
+      font-size:12px;
+    }
+
+    .footer-links a:hover {
+      color:var(--gold-light);
+    }
+
+    /* ARABIC */
+
+    body[dir="rtl"] .eyebrow:before {
+      display:none;
+    }
+
+    body[dir="rtl"] .eyebrow:after {
+      content:"";
+      width:34px;
+      height:1px;
+      background:var(--gold);
+    }
+
+    body[dir="rtl"] .intro-note {
+      border-left:0;
+      border-right:2px solid var(--gold);
+      padding:8px 24px 8px 0;
+    }
+
+    body[dir="rtl"] .brand-name {
+      font-family:var(--arabic);
+      font-weight:800;
+    }
+
+    body[dir="rtl"] .section-title,
+    body[dir="rtl"] h1 {
+      font-family:var(--arabic);
+      letter-spacing:0;
+    }
+
+    body[dir="rtl"] .card-body h3,
+    body[dir="rtl"] .journal-content h3 {
+      font-family:var(--arabic);
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:900px) {
+      .nav-links { gap:16px; }
+      .hero-inner { gap:30px; }
+      .hero-art { min-height:360px; }
+      .hero-photo { height:370px; }
+      .collection-grid { grid-template-columns:repeat(2,1fr); }
+      .collection-card img { height:240px; }
+      .intro-grid { gap:40px; }
+      .contact-box { padding:38px; }
+    }
+
+    @media(max-width:680px) {
+      .nav-wrap {
+        height:70px;
+        padding:0 18px;
+      }
+
+      .nav-links {
+        display:none;
+        position:absolute;
+        top:70px;
+        left:0;
+        right:0;
+        background:var(--paper);
+        padding:18px 24px 24px;
+        border-bottom:1px solid var(--line);
+        flex-direction:column;
+        align-items:stretch;
+        gap:15px;
+      }
+
+      .nav-links.open { display:flex; }
+      .menu-btn { display:inline-flex; }
+      .brand-name { font-size:22px; }
+
+      .hero { min-height:0; }
+
+      .hero-inner {
+        grid-template-columns:1fr;
+        padding:72px 22px 65px;
+        gap:35px;
+      }
+
+      h1 { font-size:58px; }
+      .hero-copy { font-size:14px; }
+
+      .hero-art {
+        min-height:300px;
+        margin:0 10px 8px;
+      }
+
+      .hero-photo {
+        height:310px;
+        width:100%;
+      }
+
+      .hero-stamp {
+        width:94px;
+        height:94px;
+        font-size:12px;
+        left:-12px;
+        bottom:8px;
+      }
+
+      .section { padding:70px 22px; }
+
+      .intro-grid {
+        grid-template-columns:1fr;
+        gap:25px;
+      }
+
+      .intro-note { font-size:19px; }
+
+      .collection-head { display:block; }
+
+      .collection-head .section-intro {
+        margin-top:12px;
+      }
+
+      .collection-grid { gap:12px; }
+
+      .collection-card img { height:180px; }
+
+      .card-body {
+        padding:16px 13px 18px;
+      }
+
+      .card-body h3 { font-size:18px; }
+
+      .journal-grid {
+        grid-template-columns:1fr;
+        gap:16px;
+      }
+
+      .journal-card img { height:220px; }
+
+      .contact-box {
+        grid-template-columns:1fr;
+        padding:30px 22px;
+      }
+
+      .contact-box .section-title { font-size:31px; }
+
+      .footer-inner {
+        justify-content:center;
+        text-align:center;
+        flex-direction:column;
+      }
+
+      .footer-links {
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+    }
+
+    @media(max-width:390px) {
+      .collection-grid { grid-template-columns:1fr; }
+      .collection-card img { height:220px; }
+      .lang-btn { padding:8px 10px; }
+    }
+
+    [hidden] {
+      display:none!important;
+    }
+  </style>
 </head>
+
 <body>
+
   <div class="topline"></div>
+
+  <!-- HEADER -->
   <header class="site-header">
     <div class="nav-wrap">
+
       <a class="brand" href="#home" aria-label="HarirBay home">
         <span class="brand-mark">H</span>
         <span class="brand-name">Harir<span>Bay</span></span>
       </a>
+
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#about" data-en="Our Story" data-ar="قصتنا">Our Story</a>
         <a href="#collections" data-en="Explore" data-ar="اكتشف">Explore</a>
         <a href="#journal" data-en="Journal" data-ar="المجلة">Journal</a>
         <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
       </nav>
+
       <div class="nav-actions">
-        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">العربية</button>
-        <button class="menu-btn" id="menuToggle" type="button" aria-label="Open menu">☰</button>
+        <button class="lang-btn" id="langToggle" type="button">العربية</button>
+        <button class="menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
       </div>
+
     </div>
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-inner">
+
         <div>
-          <div class="eyebrow" data-en="A world of texture & elegance" data-ar="عالم من الملمس والأناقة">A world of texture & elegance</div>
-          <h1 data-en-html="The Art of <em>Fine</em><br>Textiles." data-ar-html="فن <em>الأقمشة</em><br>الراقية.">The Art of <em>Fine</em><br>Textiles.</h1>
-          <p class="hero-copy" data-en="HarirBay is a space for discovering the beauty of silk, fine fabrics, thoughtful craftsmanship and timeless style. Explore materials, ideas and stories shaped by a love of detail." data-ar="HarirBay مساحة لاكتشاف جمال الحرير والأقمشة الراقية والحرفية المتقنة والأناقة التي تتجاوز الزمن. اكتشف الخامات والأفكار والقصص التي تصنعها العناية بالتفاصيل.">HarirBay is a space for discovering the beauty of silk, fine fabrics, thoughtful craftsmanship and timeless style. Explore materials, ideas and stories shaped by a love of detail.</p>
+          <div class="eyebrow" data-en="A world of texture & elegance" data-ar="عالم من الملمس والأناقة">
+            A world of texture & elegance
+          </div>
+
+          <h1 data-en-html="The Art of <em>Fine</em><br>Textiles." data-ar-html="فن <em>الأقمشة</em><br>الراقية.">
+            The Art of <em>Fine</em><br>Textiles.
+          </h1>
+
+          <p class="hero-copy" data-en="HarirBay is a space for discovering the beauty of silk, fine fabrics, thoughtful craftsmanship and timeless style. Explore materials, ideas and stories shaped by a love of detail." data-ar="HarirBay مساحة لاكتشاف جمال الحرير والأقمشة الراقية والحرفية المتقنة والأناقة التي تتجاوز الزمن. اكتشف الخامات والأفكار والقصص التي تصنعها العناية بالتفاصيل.">
+            HarirBay is a space for discovering the beauty of silk, fine fabrics, thoughtful craftsmanship and timeless style. Explore materials, ideas and stories shaped by a love of detail.
+          </p>
+
           <div class="hero-buttons">
             <a class="btn btn-gold" href="#collections" data-en="EXPLORE THE WORLD" data-ar="اكتشف عالم الأقمشة">EXPLORE THE WORLD</a>
             <a class="btn btn-outline" href="#about" data-en="OUR STORY" data-ar="قصتنا">OUR STORY</a>
           </div>
         </div>
+
         <div class="hero-art">
-          <img class="hero-photo" src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85" alt="Editorial fashion and fabric inspiration" fetchpriority="high">
+          <img class="hero-photo"
+            src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85"
+            alt="Editorial fashion and fabric inspiration"
+            fetchpriority="high">
+
           <div class="photo-frame"></div>
-          <div class="hero-stamp" data-en-html="QUALITY<br>IN EVERY<br>DETAIL" data-ar-html="جودة<br>في كل<br>تفصيل">QUALITY<br>IN EVERY<br>DETAIL</div>
+
+          <div class="hero-stamp"
+            data-en-html="QUALITY<br>IN EVERY<br>DETAIL"
+            data-ar-html="جودة<br>في كل<br>تفصيل">
+            QUALITY<br>IN EVERY<br>DETAIL
+          </div>
         </div>
+
       </div>
     </section>
 
+    <!-- ABOUT -->
     <section class="section" id="about">
       <div class="section-inner intro-grid">
+
         <div>
           <div class="section-kicker" data-en="The HarirBay perspective" data-ar="رؤية حرير باي">The HarirBay perspective</div>
-          <h2 class="section-title" data-en-html="Beauty begins<br>with the material." data-ar-html="الجمال يبدأ<br>من الخامة.">Beauty begins<br>with the material.</h2>
+
+          <h2 class="section-title"
+            data-en-html="Beauty begins<br>with the material."
+            data-ar-html="الجمال يبدأ<br>من الخامة.">
+            Beauty begins<br>with the material.
+          </h2>
         </div>
+
         <div>
-          <p class="section-intro" data-en="The character of a garment, a space or an object often begins with the material behind it. HarirBay brings together inspiration and useful knowledge around textiles, silk, fabric selection and the details that give design its lasting character." data-ar="غالباً ما تبدأ شخصية قطعة الملابس أو المساحة أو المنتج من الخامة التي تقف خلفها. تجمع HarirBay الإلهام والمعرفة المفيدة حول المنسوجات والحرير واختيار الأقمشة والتفاصيل التي تمنح التصميم طابعه المستدام.">The character of a garment, a space or an object often begins with the material behind it. HarirBay brings together inspiration and useful knowledge around textiles, silk, fabric selection and the details that give design its lasting character.</p>
-          <div class="intro-note" style="margin-top:28px" data-en="A thoughtful guide to materials, craftsmanship and considered style." data-ar="دليل ملهم للخامات والحرفية والأناقة المدروسة.">A thoughtful guide to materials, craftsmanship and considered style.</div>
+          <p class="section-intro"
+            data-en="The character of a garment, a space or an object often begins with the material behind it. HarirBay brings together inspiration and useful knowledge around textiles, silk, fabric selection and the details that give design its lasting character."
+            data-ar="غالباً ما تبدأ شخصية قطعة الملابس أو المساحة أو المنتج من الخامة التي تقف خلفها. تجمع HarirBay الإلهام والمعرفة المفيدة حول المنسوجات والحرير واختيار الأقمشة والتفاصيل التي تمنح التصميم طابعه المستدام.">
+            The character of a garment, a space or an object often begins with the material behind it. HarirBay brings together inspiration and useful knowledge around textiles, silk, fabric selection and the details that give design its lasting character.
+          </p>
+
+          <div class="intro-note" style="margin-top:28px"
+            data-en="A thoughtful guide to materials, craftsmanship and considered style."
+            data-ar="دليل ملهم للخامات والحرفية والأناقة المدروسة.">
+            A thoughtful guide to materials, craftsmanship and considered style.
+          </div>
         </div>
+
       </div>
     </section>
 
+    <!-- COLLECTIONS -->
     <section class="section collection" id="collections">
       <div class="section-inner">
+
         <div class="collection-head">
           <div>
             <div class="section-kicker" data-en="Explore the details" data-ar="اكتشف التفاصيل">Explore the details</div>
             <h2 class="section-title" data-en="A world of materials" data-ar="عالم من الخامات">A world of materials</h2>
           </div>
-          <p class="section-intro" data-en="Four perspectives on the materials and ideas that shape thoughtful design." data-ar="أربع زوايا لاستكشاف الخامات والأفكار التي تصنع التصميم المتقن.">Four perspectives on the materials and ideas that shape thoughtful design.</p>
+
+          <p class="section-intro"
+            data-en="Four perspectives on the materials and ideas that shape thoughtful design."
+            data-ar="أربع زوايا لاستكشاف الخامات والأفكار التي تصنع التصميم المتقن.">
+            Four perspectives on the materials and ideas that shape thoughtful design.
+          </p>
         </div>
+
         <div class="collection-grid">
+
           <article class="collection-card">
             <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80" alt="Silk textile close-up" loading="lazy">
-            <div class="card-body"><span class="card-number">01 / MATERIAL</span><h3 data-en="The World of Silk" data-ar="عالم الحرير">The World of Silk</h3><p data-en="Discover the qualities, origins and distinctive character of silk." data-ar="تعرّف على خصائص الحرير ومصادره وسماته المميزة.">Discover the qualities, origins and distinctive character of silk.</p></div>
+            <div class="card-body">
+              <span class="card-number">01 / MATERIAL</span>
+              <h3 data-en="The World of Silk" data-ar="عالم الحرير">The World of Silk</h3>
+              <p data-en="Discover the qualities, origins and distinctive character of silk." data-ar="تعرّف على خصائص الحرير ومصادره وسماته المميزة.">Discover the qualities, origins and distinctive character of silk.</p>
+            </div>
           </article>
+
           <article class="collection-card">
             <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=700&q=80" alt="Fine fabric and textile rolls" loading="lazy">
-            <div class="card-body"><span class="card-number">02 / TEXTURE</span><h3 data-en="Fine Fabrics" data-ar="الأقمشة الراقية">Fine Fabrics</h3><p data-en="A closer look at texture, weave, drape and fabric selection." data-ar="نظرة أعمق إلى الملمس والنسيج والانسيابية واختيار القماش.">A closer look at texture, weave, drape and fabric selection.</p></div>
+            <div class="card-body">
+              <span class="card-number">02 / TEXTURE</span>
+              <h3 data-en="Fine Fabrics" data-ar="الأقمشة الراقية">Fine Fabrics</h3>
+              <p data-en="A closer look at texture, weave, drape and fabric selection." data-ar="نظرة أعمق إلى الملمس والنسيج والانسيابية واختيار القماش.">A closer look at texture, weave, drape and fabric selection.</p>
+            </div>
           </article>
+
           <article class="collection-card">
             <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80" alt="Timeless fashion styling" loading="lazy">
-            <div class="card-body"><span class="card-number">03 / STYLE</span><h3 data-en="Timeless Fashion" data-ar="الأزياء الخالدة">Timeless Fashion</h3><p data-en="Ideas for considered style, thoughtful details and lasting appeal." data-ar="أفكار للأناقة المدروسة والتفاصيل المتقنة والجاذبية المستمرة.">Ideas for considered style, thoughtful details and lasting appeal.</p></div>
+            <div class="card-body">
+              <span class="card-number">03 / STYLE</span>
+              <h3 data-en="Timeless Fashion" data-ar="الأزياء الخالدة">Timeless Fashion</h3>
+              <p data-en="Ideas for considered style, thoughtful details and lasting appeal." data-ar="أفكار للأناقة المدروسة والتفاصيل المتقنة والجاذبية المستمرة.">Ideas for considered style, thoughtful details and lasting appeal.</p>
+            </div>
           </article>
+
           <article class="collection-card">
             <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80" alt="Elegant interior materials and design" loading="lazy">
-            <div class="card-body"><span class="card-number">04 / CRAFT</span><h3 data-en="Craft & Design" data-ar="الحرفية والتصميم">Craft & Design</h3><p data-en="The techniques and finishing touches behind considered creations." data-ar="التقنيات واللمسات النهائية خلف الأعمال المصممة بعناية.">The techniques and finishing touches behind considered creations.</p></div>
+            <div class="card-body">
+              <span class="card-number">04 / CRAFT</span>
+              <h3 data-en="Craft & Design" data-ar="الحرفية والتصميم">Craft & Design</h3>
+              <p data-en="The techniques and finishing touches behind considered creations." data-ar="التقنيات واللمسات النهائية خلف الأعمال المصممة بعناية.">The techniques and finishing touches behind considered creations.</p>
+            </div>
           </article>
+
         </div>
       </div>
     </section>
 
+    <!-- PHILOSOPHY -->
     <section class="section manifesto">
       <div class="section-inner">
+
         <div class="section-kicker" data-en="Our philosophy" data-ar="فلسفتنا">Our philosophy</div>
-        <h2 class="section-title" data-en-html="Less noise. More <em style='color:var(--gold-light)'>meaning</em> in every detail." data-ar-html="تفاصيل أقل ضجيجاً،<br><em style='color:var(--gold-light)'>ومعنى أكبر.</em>">Less noise. More <em style="color:var(--gold-light)">meaning</em> in every detail.</h2>
-        <p data-en="We believe good design is not only about appearance. It is about understanding materials, respecting the craft and choosing details that feel considered and enduring." data-ar="نؤمن أن التصميم الجيد لا يتعلق بالمظهر وحده، بل بفهم الخامات واحترام الحرفة واختيار التفاصيل المدروسة التي تحتفظ بجمالها مع الوقت.">We believe good design is not only about appearance. It is about understanding materials, respecting the craft and choosing details that feel considered and enduring.</p>
+
+        <h2 class="section-title"
+          data-en-html="Less noise. More <em style='color:var(--gold-light)'>meaning</em> in every detail."
+          data-ar-html="تفاصيل أقل ضجيجاً،<br><em style='color:var(--gold-light)'>ومعنى أكبر.</em>">
+          Less noise. More <em style="color:var(--gold-light)">meaning</em> in every detail.
+        </h2>
+
+        <p data-en="We believe good design is not only about appearance. It is about understanding materials, respecting the craft and choosing details that feel considered and enduring."
+          data-ar="نؤمن أن التصميم الجيد لا يتعلق بالمظهر وحده، بل بفهم الخامات واحترام الحرفة واختيار التفاصيل المدروسة التي تحتفظ بجمالها مع الوقت.">
+          We believe good design is not only about appearance. It is about understanding materials, respecting the craft and choosing details that feel considered and enduring.
+        </p>
+
       </div>
     </section>
 
+    <!-- JOURNAL -->
     <section class="section" id="journal">
       <div class="section-inner">
+
         <div class="section-kicker" data-en="Notes & inspiration" data-ar="ملاحظات وإلهام">Notes & inspiration</div>
+
         <h2 class="section-title" data-en="The HarirBay Journal" data-ar="مجلة HarirBay">The HarirBay Journal</h2>
-        <p class="section-intro" data-en="Ideas and introductory guides for anyone curious about fabrics, materials and thoughtful style." data-ar="أفكار وأدلة تعريفية لكل من يهتم بالأقمشة والخامات والأناقة المدروسة.">Ideas and introductory guides for anyone curious about fabrics, materials and thoughtful style.</p>
+
+        <p class="section-intro"
+          data-en="Ideas and introductory guides for anyone curious about fabrics, materials and thoughtful style."
+          data-ar="أفكار وأدلة تعريفية لكل من يهتم بالأقمشة والخامات والأناقة المدروسة.">
+          Ideas and introductory guides for anyone curious about fabrics, materials and thoughtful style.
+        </p>
+
         <div class="journal-grid">
+
           <article class="journal-card">
             <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=800&q=80" alt="Silk fabric detail" loading="lazy">
-            <div class="journal-content"><small data-en="MATERIAL GUIDE" data-ar="دليل الخامات">MATERIAL GUIDE</small><h3 data-en="Getting to Know Silk" data-ar="مدخل إلى عالم الحرير">Getting to Know Silk</h3><p data-en="An introduction to silk, its natural characteristics and the details that distinguish its different types." data-ar="مقدمة عن الحرير وخصائصه الطبيعية والتفاصيل التي تميز أنواعه المختلفة.">An introduction to silk, its natural characteristics and the details that distinguish its different types.</p></div>
+            <div class="journal-content">
+              <small data-en="MATERIAL GUIDE" data-ar="دليل الخامات">MATERIAL GUIDE</small>
+              <h3 data-en="Getting to Know Silk" data-ar="مدخل إلى عالم الحرير">Getting to Know Silk</h3>
+              <p data-en="An introduction to silk, its natural characteristics and the details that distinguish its different types." data-ar="مقدمة عن الحرير وخصائصه الطبيعية والتفاصيل التي تميز أنواعه المختلفة.">An introduction to silk, its natural characteristics and the details that distinguish its different types.</p>
+            </div>
           </article>
+
           <article class="journal-card">
             <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=80" alt="Textile selection" loading="lazy">
-            <div class="journal-content"><small data-en="HOW TO CHOOSE" data-ar="كيف تختار">HOW TO CHOOSE</small><h3 data-en="Choosing the Right Fabric" data-ar="كيف تختار القماش المناسب">Choosing the Right Fabric</h3><p data-en="A practical starting point for comparing texture, weight, drape and intended use." data-ar="بداية عملية لمقارنة الملمس والوزن والانسيابية والاستخدام المناسب.">A practical starting point for comparing texture, weight, drape and intended use.</p></div>
+            <div class="journal-content">
+              <small data-en="HOW TO CHOOSE" data-ar="كيف تختار">HOW TO CHOOSE</small>
+              <h3 data-en="Choosing the Right Fabric" data-ar="كيف تختار القماش المناسب">Choosing the Right Fabric</h3>
+              <p data-en="A practical starting point for comparing texture, weight, drape and intended use." data-ar="بداية عملية لمقارنة الملمس والوزن والانسيابية والاستخدام المناسب.">A practical starting point for comparing texture, weight, drape and intended use.</p>
+            </div>
           </article>
+
           <article class="journal-card">
             <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Fashion and personal style" loading="lazy">
-            <div class="journal-content"><small data-en="STYLE NOTES" data-ar="ملاحظات أسلوبية">STYLE NOTES</small><h3 data-en="The Value of Timeless Style" data-ar="قيمة الأناقة الخالدة">The Value of Timeless Style</h3><p data-en="Why thoughtful choices, quality materials and careful finishing can outlast passing trends." data-ar="لماذا يمكن للاختيارات المدروسة والخامات الجيدة والتشطيب المتقن أن تتجاوز الصيحات العابرة.">Why thoughtful choices, quality materials and careful finishing can outlast passing trends.</p></div>
+            <div class="journal-content">
+              <small data-en="STYLE NOTES" data-ar="ملاحظات أسلوبية">STYLE NOTES</small>
+              <h3 data-en="The Value of Timeless Style" data-ar="قيمة الأناقة الخالدة">The Value of Timeless Style</h3>
+              <p data-en="Why thoughtful choices, quality materials and careful finishing can outlast passing trends." data-ar="لماذا يمكن للاختيارات المدروسة والخامات الجيدة والتشطيب المتقن أن تتجاوز الصيحات العابرة.">Why thoughtful choices, quality materials and careful finishing can outlast passing trends.</p>
+            </div>
           </article>
+
         </div>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="section contact" id="contact">
       <div class="section-inner">
+
         <div class="contact-box">
+
           <div>
             <div class="section-kicker" data-en="Stay connected" data-ar="ابقَ على تواصل">Stay connected</div>
+
             <h2 class="section-title" data-en="Let’s start a conversation." data-ar="لنبدأ حواراً.">Let’s start a conversation.</h2>
-            <p data-en="For editorial enquiries, collaborations or general questions, get in touch." data-ar="للاستفسارات التحريرية أو التعاون أو الأسئلة العامة، يسعدنا تواصلك.">For editorial enquiries, collaborations or general questions, get in touch.</p>
+
+            <p data-en="For editorial enquiries, collaborations or general questions, get in touch."
+              data-ar="للاستفسارات التحريرية أو التعاون أو الأسئلة العامة، يسعدنا تواصلك.">
+              For editorial enquiries, collaborations or general questions, get in touch.
+            </p>
           </div>
+
           <div class="contact-actions">
             <a class="btn btn-dark" href="mailto:m0508928219@gmail.com?subject=HarirBay%20Enquiry" data-en="SEND AN EMAIL" data-ar="إرسال بريد إلكتروني">SEND AN EMAIL</a>
+
             <a class="btn btn-gold" href="https://wa.me/966508928219" target="_blank" rel="noopener" data-en="WHATSAPP" data-ar="واتساب">WHATSAPP</a>
           </div>
+
         </div>
       </div>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <div class="footer-inner">
+
       <div>
         <div class="footer-brand">Harir<span>Bay</span></div>
-        <div class="footer-small" data-en="A considered perspective on textiles, craft and style." data-ar="رؤية متأنية في عالم المنسوجات والحرفية والأناقة.">A considered perspective on textiles, craft and style.</div>
+        <div class="footer-small" data-en="A considered perspective on textiles, craft and style." data-ar="رؤية متأنية في عالم المنسوجات والحرفية والأناقة.">
+          A considered perspective on textiles, craft and style.
+        </div>
       </div>
+
       <div class="footer-links">
         <a href="#about" data-en="About" data-ar="عن الموقع">About</a>
         <a href="#collections" data-en="Explore" data-ar="اكتشف">Explore</a>
         <a href="#journal" data-en="Journal" data-ar="المجلة">Journal</a>
         <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
       </div>
-      <div class="footer-small">© <span id="year">2026</span> HarirBay.com. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></div>
+
+      <div class="footer-small">
+        © <span id="year">2026</span> HarirBay.com.
+        <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span>
+      </div>
+
     </div>
   </footer>
 
+  <!-- JAVASCRIPT -->
   <script>
     (function(){
+
       const langButton = document.getElementById('langToggle');
       const menuButton = document.getElementById('menuToggle');
       const nav = document.getElementById('navLinks');
+
       let currentLang = 'en';
 
       function setLanguage(lang){
+
         currentLang = lang;
+
         const isArabic = lang === 'ar';
+
         document.documentElement.lang = lang;
         document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
         document.body.dir = isArabic ? 'rtl' : 'ltr';
+
         document.title = isArabic
           ? 'HarirBay | عالم الأقمشة الراقية والأناقة الخالدة'
           : 'HarirBay | The World of Fine Textiles & Timeless Style';
 
         document.querySelectorAll('[data-en]').forEach(el => {
-          el.textContent = isArabic ? el.dataset.ar : el.dataset.en;
+
+          el.textContent = isArabic
+            ? el.dataset.ar
+            : el.dataset.en;
+
         });
+
         document.querySelectorAll('[data-en-html]').forEach(el => {
-          el.innerHTML = isArabic ? el.dataset.arHtml : el.dataset.enHtml;
+
+          el.innerHTML = isArabic
+            ? el.dataset.arHtml
+            : el.dataset.enHtml;
+
         });
+
         langButton.textContent = isArabic ? 'English' : 'العربية';
-        langButton.setAttribute('aria-label', isArabic ? 'Switch to English' : 'التبديل إلى العربية');
+
+        langButton.setAttribute(
+          'aria-label',
+          isArabic ? 'Switch to English' : 'التبديل إلى العربية'
+        );
+
       }
 
-      langButton.addEventListener('click', () => setLanguage(currentLang === 'en' ? 'ar' : 'en'));
-      menuButton.addEventListener('click', () => {
-        const opened = nav.classList.toggle('open');
-        menuButton.setAttribute('aria-expanded', String(opened));
+      langButton.addEventListener('click', function(){
+
+        setLanguage(currentLang === 'en' ? 'ar' : 'en');
+
       });
-      nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => nav.classList.remove('open')));
-      document.getElementById('year').textContent = new Date().getFullYear();
+
+      menuButton.addEventListener('click', function(){
+
+        const opened = nav.classList.toggle('open');
+
+        menuButton.setAttribute(
+          'aria-expanded',
+          String(opened)
+        );
+
+      });
+
+      nav.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', function(){
+
+          nav.classList.remove('open');
+          menuButton.setAttribute('aria-expanded','false');
+
+        });
+
+      });
+
+      document.getElementById('year').textContent =
+        new Date().getFullYear();
+
     })();
   </script>
+
 </body>
 </html>
